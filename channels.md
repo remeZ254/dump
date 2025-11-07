@@ -25,4 +25,6 @@ List of software development channels I currently follow
 
 [# Scott Bailey](https://www.youtube.com/@ScottABailey) - Concepts and Angular
 
+[# Syntax](https://www.youtube.com/@syntaxfm) - Css Battles and Tech news
+
 [# Typed Rocks](https://www.youtube.com/@Typed-Rocks) - Typescript
